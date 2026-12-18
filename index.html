@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="bn" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABM Academy | Home</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Welcome to ABM Academy. Explore high-quality, expert-designed interactive courses in Electrical Engineering, Software Development, Artificial Intelligence, and Career Growth.">
+  <meta name="keywords" content="ABM Academy, Ed-tech, EEE Job Prep, Web Development, AI, Machine Learning, Diploma EEE">
+  <meta name="author" content="ABM Academy">
+  
+  <!-- FontAwesome & Custom Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Glowing Blurs -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Header Section -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <div class="logo" id="site-logo" onclick="window.location.href='index.html'">
+        <img src="./abm academy logo.png" alt="ABM Academy Logo" onerror="this.src='https://img.icons8.com/color/96/graduation-cap.png'; this.style.height='35px'">
+        <span>ABM Academy</span>
+      </div>
+      
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">হোম</a></li>
+          <li><a href="explore-courses.html">কোর্সসমূহ</a></li>
+          <li><a href="instructors-hub.html">ইনস্ট্রাক্টর হাব</a></li>
+          <li><a href="student-success.html">স্টুডেন্ট সাকসেস</a></li>
+          <li><a href="contact-us.html">যোগাযোগ</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="btn-icon theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="explore-courses.html" class="btn-primary" id="header-cta-btn">
+          <span>কোর্স ব্রাউজ করুন</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-tag">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>আপনার শেখার অগ্রযাত্রায় আমরা সারথি</span>
+      </div>
+      <h1 class="hero-title">
+        ক্যারিয়ার গড়ুন <span>ভবিষ্যতের</span><br>দক্ষতা ও প্রযুক্তির সাথে
+      </h1>
+      <p class="hero-subtitle">
+        ABM Academy-তে রয়েছে বিশ্বমানের এড-টেক লার্নিং মডিউল, ইন্টারঅ্যাক্টিভ সিমুলেটর এবং অভিজ্ঞ মেন্টরদের গাইডলাইন। আজই যুক্ত হয়ে দক্ষতা বাড়ান।
+      </p>
+      
+      <div style="display: flex; gap: 16px; justify-content: center; margin-bottom: 40px;">
+        <a href="explore-courses.html" class="btn-primary" style="padding: 14px 28px; font-size: 1rem;">
+          <span>কোর্সগুলো দেখুন</span>
+          <i class="fa-solid fa-book-open"></i>
+        </a>
+        <a href="contact-us.html" class="btn-icon" style="width: auto; padding: 0 24px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;">
+          <span>আমাদের সাথে যোগাযোগ করুন</span>
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Success Metrics Section -->
+  <div class="container">
+    <section class="stats" id="stats-board">
+      <div class="stat-card">
+        <div class="stat-number">৫,০০০+</div>
+        <div class="stat-label">অ্যাক্টিভ শিক্ষার্থী</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">১০+</div>
+        <div class="stat-label">প্রফেশনাল কোর্স</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">১৫+</div>
+        <div class="stat-label">এক্সপার্ট মেন্টর</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">৪.৮/৫</div>
+        <div class="stat-label">গড় স্টুডেন্ট রেটিং</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Featured Courses Preview Grid -->
+  <section class="container" style="padding-bottom: 80px;">
+    <div class="section-header">
+      <h2 class="section-title">ফিচার্ড কোর্সসমূহ</h2>
+      <p class="section-desc">আমাদের জনপ্রিয় ও প্র্যাক্টিক্যাল কোর্সগুলো যা ইতিমধ্যে বহু শিক্ষার্থীর সফলতার দুয়ার উন্মোচন করেছে।</p>
+    </div>
+    
+    <!-- Render 3 featured course cards dynamically via app.js -->
+    <div class="courses-grid" id="courses-grid"></div>
+    
+    <div style="text-align: center; margin-top: 20px;">
+      <a href="explore-courses.html" class="btn-primary" style="padding: 12px 28px;">
+        <span>সব কোর্স ব্রাউজ করুন</span>
+        <i class="fa-solid fa-chevron-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Features/Benefits Showcase Section -->
+  <section class="features-section" id="why-choose-us" style="background: var(--bg-tertiary); padding: 80px 0;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">কেন ABM Academy সেরা?</h2>
+        <p class="section-desc">শিক্ষার্থীদের সর্বোচ্চ সুবিধা ও গুণগত মান নিশ্চিত করাই আমাদের মূল লক্ষ্য।</p>
+      </div>
+      
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <h3 class="feature-title">ইন্টারঅ্যাক্টিভ লার্নিং</h3>
+          <p class="feature-desc">আমাদের EEE কমিউনিকেশন সিমুলেটরের মতো রিয়েল-টাইম টুলের মাধ্যমে প্র্যাক্টিক্যাল প্রজেক্ট করে শিখুন।</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h3 class="feature-title">লাইভ মেন্টরশিপ</h3>
+          <p class="feature-desc">যেকোনো সমস্যা সমাধানে সরাসরি মেন্টরদের সহায়তা ও ফিডব্যাক পাওয়ার ডেডিকেটেড সাপোর্ট সিস্টেম।</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h3 class="feature-title">ভেরিফাইড সার্টিফিকেট</h3>
+          <p class="feature-desc">সাফল্যের সাথে কোর্স সম্পন্ন করে অর্জন করুন ইন্ডাস্ট্রি-ভ্যালুড সার্টিফিকেট যা আপনার সিভি সমৃদ্ধ করবে।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section Summary -->
+  <section class="testimonials" id="student-reviews">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">আমাদের শিক্ষার্থীদের সাফল্যগাথা</h2>
+        <p class="section-desc">ABM Academy-র সাথে যারা তাদের ক্যারিয়ারের লক্ষ্যপূরণে এগিয়ে গেছে, তাদের মতামত শুনুন।</p>
+      </div>
+      
+      <div class="testimonial-slider-container">
+        <div class="testimonial-track" id="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <p class="testimonial-text">
+                "ABM Academy-র EEE জব প্রিপারেশন কোর্সটি অসাধারণ। বিশেষ করে পালস কোড মডুলেশন (PCM) ও কম্প্যান্ডিংয়ের সিমুলেটরটি ব্যবহার করে আমি কঠিন গাণিতিক সমস্যাগুলো খুব সহজে বুঝতে পেরেছি!"
+              </p>
+              <div class="testimonial-author">
+                <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=80" alt="Student avatar">
+                <span class="testimonial-name">মোঃ সাব্বির রহমান</span>
+                <span class="testimonial-role">সহকারী প্রকৌশলী (টেলিকম)</span>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <p class="testimonial-text">
+                "ওয়েব ডেভেলপমেন্টের কোর্সটি সম্পন্ন করার পর আমি ইন্টারনেটের বিভিন্ন বাস্তবমুখী কাজ করতে আত্মবিশ্বাসী বোধ করছি। কোর্স ম্যাটেরিয়াল ও প্রজেক্ট গাইড চমৎকার!"
+              </p>
+              <div class="testimonial-author">
+                <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Student avatar">
+                <span class="testimonial-name">নুসরাত জাহান</span>
+                <span class="testimonial-role">রিয়্যাক্ট ডেভেলপার</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots">
+          <!-- Dots dynamically render here -->
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="student-success.html" class="btn-primary" style="padding: 10px 24px;">
+          <span>সব রিভিউ দেখুন</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>ABM Academy</h3>
+        <p>ভবিষ্যতের প্রযুক্তির সাথে তাল মিলিয়ে নতুন দক্ষতা অর্জন এবং ক্যারিয়ার গঠনের নির্ভরযোগ্য অনলাইন লার্নিং প্লাটফর্ম।</p>
+      </div>
+      <div class="footer-links">
+        <h4>নেভিগেশন</h4>
+        <ul>
+          <li><a href="index.html">হোম</a></li>
+          <li><a href="explore-courses.html">কোর্সসমূহ</a></li>
+          <li><a href="instructors-hub.html">ইনস্ট্রাক্টর হাব</a></li>
+          <li><a href="student-success.html">স্টুডেন্ট সাকসেস</a></li>
+          <li><a href="contact-us.html">যোগাযোগ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>আইনি নোটিশ</h4>
+        <ul>
+          <li><a href="#">প্রাইভেসি পলিসি</a></li>
+          <li><a href="#">টার্মস অফ সার্ভিস</a></li>
+          <li><a href="#">রিফান্ড পলিসি</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© ২০২৬ ABM Academy. সর্বস্বত্ব সংরক্ষিত।</p>
+      <p>ডিজাইন ও ডেভেলপমেন্ট করেছে Antigravity AI</p>
+    </div>
+  </footer>
+
+  <!-- Script Inclusions -->
+  <script src="app.js"></script>
+</body>
+</html>
+

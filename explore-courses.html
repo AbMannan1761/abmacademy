@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="bn" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABM Academy | Explore Courses</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore high-quality, expert-designed interactive courses in Electrical Engineering, Software Development, Artificial Intelligence, and Career Growth at ABM Academy.">
+  <meta name="keywords" content="Courses, EEE, AI, Machine Learning, Web Development, Soft Skills">
+  <meta name="author" content="ABM Academy">
+  
+  <!-- FontAwesome & Custom Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Glowing Blurs -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Header Section -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <div class="logo" id="site-logo" onclick="window.location.href='index.html'">
+        <img src="./abm academy logo.png" alt="ABM Academy Logo" onerror="this.src='https://img.icons8.com/color/96/graduation-cap.png'; this.style.height='35px'">
+        <span>ABM Academy</span>
+      </div>
+      
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">হোম</a></li>
+          <li><a href="explore-courses.html">কোর্সসমূহ</a></li>
+          <li><a href="instructors-hub.html">ইনস্ট্রাক্টর হাব</a></li>
+          <li><a href="student-success.html">স্টুডেন্ট সাকসেস</a></li>
+          <li><a href="contact-us.html">যোগাযোগ</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="btn-icon theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="explore-courses.html" class="btn-primary" id="header-cta-btn">
+          <span>কোর্স ব্রাউজ করুন</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subpage Hero Section -->
+  <section class="subpage-hero">
+    <div class="container">
+      <h1 class="subpage-title">আমাদের কোর্সসমূহ</h1>
+      <p class="subpage-subtitle">নতুন দক্ষতা অর্জন করুন, স্বনামধন্য শিক্ষকদের মডিউল অনুসরণ করুন এবং আপনার কর্মজীবনকে এক নতুন স্তরে নিয়ে যান।</p>
+    </div>
+  </section>
+
+  <!-- Search and Dynamic Filters Section -->
+  <section class="container" style="padding-bottom: 80px;">
+    <div class="search-filter-box">
+      <div class="search-bar">
+        <div class="search-input-wrapper">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-input" class="search-input" placeholder="কোর্সের নাম, টপিক বা ক্যাটাগরি দিয়ে অনুসন্ধান করুন...">
+        </div>
+      </div>
+      <div class="category-filters" id="category-filters">
+        <!-- Dynamic filters load here -->
+      </div>
+    </div>
+
+    <!-- Main Course Grid -->
+    <div class="courses-grid" id="courses-grid">
+      <!-- Loaded dynamically via app.js -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>ABM Academy</h3>
+        <p>ভবিষ্যতের প্রযুক্তির সাথে তাল মিলিয়ে নতুন দক্ষতা অর্জন এবং ক্যারিয়ার গঠনের নির্ভরযোগ্য অনলাইন লার্নিং প্লাটফর্ম।</p>
+      </div>
+      <div class="footer-links">
+        <h4>নেভিগেশন</h4>
+        <ul>
+          <li><a href="index.html">হোম</a></li>
+          <li><a href="explore-courses.html">কোর্সসমূহ</a></li>
+          <li><a href="instructors-hub.html">ইনস্ট্রাক্টর হাব</a></li>
+          <li><a href="student-success.html">স্টুডেন্ট সাকসেস</a></li>
+          <li><a href="contact-us.html">যোগাযোগ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>আইনি নোটিশ</h4>
+        <ul>
+          <li><a href="#">প্রাইভেসি পলিসি</a></li>
+          <li><a href="#">টার্মস অফ সার্ভিস</a></li>
+          <li><a href="#">রিফান্ড পলিসি</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© ২০২৬ ABM Academy. সর্বস্বত্ব সংরক্ষিত।</p>
+      <p>ডিজাইন ও ডেভেলপমেন্ট করেছে Antigravity AI</p>
+    </div>
+  </footer>
+
+  <!-- Script Inclusions -->
+  <script src="app.js"></script>
+</body>
+</html>
+
