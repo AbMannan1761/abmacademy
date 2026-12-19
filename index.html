@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="bn" data-theme="dark">
+<html lang="bn" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -41,6 +41,11 @@
       </nav>
       
       <div class="nav-actions">
+        <button class="xp-pill" id="xp-pill" title="পড়াশোনা ও কুইজ খেলে XP জমান!">
+          <span>⭐</span>
+          <span id="xp-count">0</span>
+          <span class="xp-label">XP</span>
+        </button>
         <button class="btn-icon theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
           <i class="fa-solid fa-moon"></i>
           <i class="fa-solid fa-sun"></i>
@@ -56,29 +61,100 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
+  <!-- Hero Section (Playful Cartoonish Study Vibe) -->
+  <section class="hero hero-playful">
     <div class="container">
-      <div class="hero-tag">
-        <i class="fa-solid fa-graduation-cap"></i>
-        <span>আপনার শেখার অগ্রযাত্রায় আমরা সারথি</span>
-      </div>
-      <h1 class="hero-title">
-        ক্যারিয়ার গড়ুন <span>ভবিষ্যতের</span><br>দক্ষতা ও প্রযুক্তির সাথে
-      </h1>
-      <p class="hero-subtitle">
-        ABM Academy-তে রয়েছে বিশ্বমানের এড-টেক লার্নিং মডিউল, ইন্টারঅ্যাক্টিভ সিমুলেটর এবং অভিজ্ঞ মেন্টরদের গাইডলাইন। আজই যুক্ত হয়ে দক্ষতা বাড়ান।
-      </p>
-      
-      <div style="display: flex; gap: 16px; justify-content: center; margin-bottom: 40px;">
-        <a href="explore-courses.html" class="btn-primary" style="padding: 14px 28px; font-size: 1rem;">
-          <span>কোর্সগুলো দেখুন</span>
-          <i class="fa-solid fa-book-open"></i>
-        </a>
-        <a href="contact-us.html" class="btn-icon" style="width: auto; padding: 0 24px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;">
-          <span>আমাদের সাথে যোগাযোগ করুন</span>
-          <i class="fa-solid fa-envelope"></i>
-        </a>
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-tag">
+            <span>🎓</span>
+            <span>মজা করে শিখুন, গড়ে তুলুন স্বপ্নের ক্যারিয়ার!</span>
+          </div>
+          <h1 class="hero-title">
+            ক্যারিয়ার গড়ুন <span class="hero-highlight">ভবিষ্যতের</span><br>দক্ষতা ও প্রযুক্তির সাথে
+          </h1>
+          <p class="hero-subtitle">
+            ABM Academy-তে পড়াশোনা আর বোরিং নয়! রঙিন ইন্টারঅ্যাক্টিভ মডিউল, কুইজ চ্যালেঞ্জ, ফোকাস টাইমার এবং অভিজ্ঞ মেন্টরদের সাথে আজই পড়ার মুডে চলে আসুন।
+          </p>
+          
+          <div class="hero-cta-row">
+            <a href="explore-courses.html" class="btn-primary" style="padding: 14px 28px; font-size: 1rem;">
+              <span>কোর্সগুলো দেখুন</span>
+              <i class="fa-solid fa-rocket"></i>
+            </a>
+            <a href="#study-hub" class="btn-secondary-pop">
+              <span>⚡ পড়ার মুড চালু করুন</span>
+            </a>
+          </div>
+
+          <div class="hero-mood-strip">
+            <span class="mood-chip mint">🎮 গেমিফায়েড লার্নিং</span>
+            <span class="mood-chip sky">🧠 কুইক ব্রেইন কুইজ</span>
+            <span class="mood-chip pink">⏱️ ফোকাস টাইমার</span>
+          </div>
+        </div>
+
+        <!-- Cute Clickable Cartoon Study Mascot -->
+        <div class="mascot-stage">
+          <div class="mascot-speech" id="mascot-speech">
+            হাই বন্ধু! 👋 আমি <strong>অ্যাবি</strong>! চলো আজ দারুণ কিছু শিখি!
+          </div>
+          <div class="mascot-card" id="mascot-card" title="আমাকে ক্লিক করো!">
+            <div class="doodle-float doodle-1">📚</div>
+            <div class="doodle-float doodle-2">💡</div>
+            <div class="doodle-float doodle-3">🚀</div>
+            <div class="doodle-float doodle-4">✏️</div>
+
+            <!-- Cute Cartoon Graduation Owl SVG -->
+            <svg class="mascot-svg" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="ABM Study Buddy Owl">
+              <!-- Graduation Cap -->
+              <polygon points="110,18 175,42 110,64 45,42" fill="#1E1B4B" stroke="#1E1B4B" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M74 52V68C74 75 90 82 110 82C130 82 146 75 146 68V52" fill="#6C5CE7" stroke="#1E1B4B" stroke-width="4"/>
+              <line x1="168" y1="44" x2="174" y2="74" stroke="#FFD93D" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="174" cy="78" r="6" fill="#FFD93D" stroke="#1E1B4B" stroke-width="3"/>
+
+              <!-- Owl Body -->
+              <ellipse cx="110" cy="134" rx="58" ry="62" fill="#6C5CE7" stroke="#1E1B4B" stroke-width="4.5"/>
+              <!-- Belly -->
+              <ellipse cx="110" cy="150" rx="38" ry="38" fill="#FFFDF5" stroke="#1E1B4B" stroke-width="3.5"/>
+              <!-- Belly Feathers -->
+              <path d="M92 144C96 150 102 150 106 144" stroke="#A29BFE" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M114 144C118 150 124 150 128 144" stroke="#A29BFE" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M103 158C107 164 113 164 117 158" stroke="#A29BFE" stroke-width="3.5" stroke-linecap="round"/>
+
+              <!-- Left Wing (Waving) -->
+              <path d="M55 128C32 118 26 94 42 86C54 80 64 98 64 114" fill="#FF6B6B" stroke="#1E1B4B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Right Wing holding mini book -->
+              <path d="M165 126C184 134 186 156 168 164C158 168 152 156 154 142" fill="#FF6B6B" stroke="#1E1B4B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Mini Book -->
+              <rect x="158" y="138" width="32" height="26" rx="5" fill="#FFD93D" stroke="#1E1B4B" stroke-width="3.5" transform="rotate(-12 158 138)"/>
+              <line x1="173" y1="138" x2="177" y2="162" stroke="#1E1B4B" stroke-width="3"/>
+
+              <!-- Glasses & Big Cute Eyes -->
+              <circle cx="88" cy="106" r="20" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="4"/>
+              <circle cx="132" cy="106" r="20" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="4"/>
+              <line x1="108" y1="106" x2="112" y2="106" stroke="#1E1B4B" stroke-width="4"/>
+              <!-- Pupils -->
+              <circle cx="91" cy="106" r="9" fill="#1E1B4B"/>
+              <circle cx="135" cy="106" r="9" fill="#1E1B4B"/>
+              <!-- Eye Sparkles -->
+              <circle cx="94" cy="102" r="3.2" fill="#FFFFFF"/>
+              <circle cx="138" cy="102" r="3.2" fill="#FFFFFF"/>
+
+              <!-- Rosy Cheeks -->
+              <ellipse cx="68" cy="122" rx="7" ry="4.5" fill="#FF85C0" opacity="0.85"/>
+              <ellipse cx="152" cy="122" rx="7" ry="4.5" fill="#FF85C0" opacity="0.85"/>
+
+              <!-- Cute Beak -->
+              <polygon points="110,114 102,126 118,126" fill="#FFD93D" stroke="#1E1B4B" stroke-width="3.5" stroke-linejoin="round"/>
+
+              <!-- Feet -->
+              <path d="M88 194L82 206M94 196L94 208M100 194L104 206" stroke="#FF9F43" stroke-width="5" stroke-linecap="round"/>
+              <path d="M120 194L116 206M126 196L126 208M132 194L138 206" stroke="#FF9F43" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="mascot-tap-hint">👆 অ্যাবি-কে ট্যাপ করে পড়ার মোটিভেশন নাও!</div>
+        </div>
       </div>
     </div>
   </section>
@@ -87,23 +163,92 @@
   <div class="container">
     <section class="stats" id="stats-board">
       <div class="stat-card">
-        <div class="stat-number">৫,০০০+</div>
+        <div class="stat-number">👨‍🎓 ৫,০০০+</div>
         <div class="stat-label">অ্যাক্টিভ শিক্ষার্থী</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number">১০+</div>
+        <div class="stat-number">📚 ১০+</div>
         <div class="stat-label">প্রফেশনাল কোর্স</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number">১৫+</div>
+        <div class="stat-number">🧑‍🏫 ১৫+</div>
         <div class="stat-label">এক্সপার্ট মেন্টর</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number">৪.৮/৫</div>
+        <div class="stat-number">⭐ ৪.৮/৫</div>
         <div class="stat-label">গড় স্টুডেন্ট রেটিং</div>
       </div>
     </section>
   </div>
+
+  <!-- Interactive Study Mood Activity Hub -->
+  <section class="study-hub-section" id="study-hub">
+    <div class="container">
+      <div class="study-hub-banner">
+        <div>
+          <h2>🎯 পড়ার মুড জোন — Study Activity Hub</h2>
+          <p>পড়াশোনা শুরুর আগে টাইমার সেট করুন, ১ মিনিটের মজার কুইজ খেলুন আর আজকের টার্গেট পূরণ করে XP জিতুন!</p>
+        </div>
+        <div class="mood-meter-box">
+          <div class="mood-meter-top">
+            <span id="mood-emoji-text">🙂 ওয়ার্ম-আপ মোড</span>
+            <span id="mood-percent">30%</span>
+          </div>
+          <div class="mood-bar-bg">
+            <div class="mood-bar-fill" id="mood-bar-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="activity-grid">
+        <!-- Activity 1: Focus Pomodoro Timer -->
+        <div class="activity-card timer-card">
+          <div class="activity-head">
+            <div class="activity-title">⏱️ ফোকাস টাইমার</div>
+            <span class="activity-badge">+১৫ XP</span>
+          </div>
+          <div class="timer-presets">
+            <button class="preset-btn active" data-minutes="25">২৫ মি. পড়া</button>
+            <button class="preset-btn" data-minutes="15">১৫ মি. রিভিশন</button>
+            <button class="preset-btn" data-minutes="5">৫ মি. ব্রেক</button>
+          </div>
+          <div class="timer-display" id="timer-display">25:00</div>
+          <div class="timer-controls">
+            <button class="btn-start" id="timer-start-btn">▶ শুরু করুন</button>
+            <button class="btn-reset" id="timer-reset-btn">↺ রিসেট</button>
+          </div>
+          <div class="timer-status" id="timer-status">ফোন দূরে রাখুন, চলুন ২৫ মিনিট মন দিয়ে পড়ি! 💪</div>
+        </div>
+
+        <!-- Activity 2: Quick Brain Challenge Quiz -->
+        <div class="activity-card quiz-card">
+          <div class="activity-head">
+            <div class="activity-title">⚡ ব্রেইন কুইজ চ্যালেঞ্জ</div>
+            <span class="activity-badge" id="quiz-counter">প্রশ্ন ১/৫</span>
+          </div>
+          <div class="quiz-question" id="quiz-question">লোড হচ্ছে...</div>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-footer">
+            <span class="quiz-feedback" id="quiz-feedback">সঠিক উত্তর দিলে +১০ XP! 🌟</span>
+            <button class="quiz-next-btn" id="quiz-next-btn">পরের প্রশ্ন ➔</button>
+          </div>
+        </div>
+
+        <!-- Activity 3: Daily Study Goals Checklist -->
+        <div class="activity-card goal-card">
+          <div class="activity-head">
+            <div class="activity-title">✅ আজকের স্টাডি টার্গেট</div>
+            <span class="activity-badge">+৫ XP / টাস্ক</span>
+          </div>
+          <ul class="goal-list" id="goal-list"></ul>
+          <div class="goal-add-row">
+            <input type="text" id="goal-input" placeholder="নতুন টার্গেট লিখুন..." maxlength="60">
+            <button id="goal-add-btn">+ যোগ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Featured Courses Preview Grid -->
   <section class="container" style="padding-bottom: 80px;">
